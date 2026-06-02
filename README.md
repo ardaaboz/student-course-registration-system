@@ -1,18 +1,18 @@
-# 🎓 Student Course Registration System
+# Student Course Registration System
 
 A comprehensive Java console application for managing student course registrations with data persistence and serialization capabilities.
 
 [![Java](https://img.shields.io/badge/Java-17-orange.svg)](https://www.oracle.com/java/)
 [![IDE](https://img.shields.io/badge/IDE-IntelliJ_IDEA-blue.svg)](https://www.jetbrains.com/idea/)
 
-> **Project Status**: ✅ Complete | **Development Time**: 3 weeks | **Complexity**: Advanced OOP
+> **Project Status**: Complete | **Development Time**: 3 weeks | **Complexity**: Advanced OOP
 
-## 🧠 Project Overview
+## Project Overview
 This project simulates a basic course registration system. It allows users to register students, create courses, enroll students in courses, and view enrollment data through a console menu interface.
 
 ---
 
-## ✅ Features
+## Features
 
 ### 1. Student and Course Classes
 
@@ -42,26 +42,26 @@ To manage the data, the following structures are used:
 
 The application provides the following menu options:
 
-- **Register a Student**  
+- **Register a Student**
   Adds a new student to the student list.
 
-- **Add a Course**  
+- **Add a Course**
   Adds a new course to the master course list.
 
-- **Enroll Student in a Course**  
-  Enrolls a student in a selected course using the student ID and course code.  
+- **Enroll Student in a Course**
+  Enrolls a student in a selected course using the student ID and course code.
   Prevents duplicate registrations.
 
-- **View All Courses of a Student**  
+- **View All Courses of a Student**
   Displays all courses a specific student is registered in.
 
-- **View All Students in a Course**  
+- **View All Students in a Course**
   Displays a list of all students enrolled in a specific course.
 
-- **Save Data**  
+- **Save Data**
   Save data by using serialization.
 
-- **Load Data**  
+- **Load Data**
   Load data by using serialization.
 
 - **Exit**
@@ -69,7 +69,7 @@ The application provides the following menu options:
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 - Java 17 or higher
@@ -81,7 +81,7 @@ The application provides the following menu options:
 3. Run the `Main.java` file
 4. Follow the console menu prompts
 
-## 🛠️ Technical Implementation
+## Technical Implementation
 
 ### Core Concepts Demonstrated
 - **Object-Oriented Design**: Proper class separation and encapsulation
@@ -93,13 +93,13 @@ The application provides the following menu options:
 ### Architecture
 ```
 src/
-├── Main.java              # Entry point and menu system
-├── Student.java           # Student entity class
-├── Course.java            # Course entity class
+├── Main.java # Entry point and menu system
+├── Student.java # Student entity class
+├── Course.java # Course entity class
 └── RegistrationManager.java # Business logic handler
 ```
 
-## 📊 Features in Detail
+## Features in Detail
 
 ### Data Validation
 - Prevents duplicate student IDs
@@ -111,13 +111,13 @@ src/
 - Error recovery for corrupted files
 - Cross-session data retention
 
-## 🔍 Code Quality Features
+## Code Quality Features
 - Clean, readable code structure
 - Comprehensive error handling
 - Modular design for easy maintenance
 - Input validation for robust operation
 
-## 🎯 Learning Outcomes
+## Learning Outcomes
 This project demonstrates proficiency in:
 - Java OOP principles
 - File I/O operations
